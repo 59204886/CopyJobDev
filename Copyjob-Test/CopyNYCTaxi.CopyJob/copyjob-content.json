@@ -1,0 +1,116 @@
+{
+  "properties": {
+    "jobMode": "Batch",
+    "source": {
+      "type": "LakehouseTable",
+      "connectionSettings": {
+        "type": "Lakehouse",
+        "typeProperties": {
+          "workspaceId": "00000000-0000-0000-0000-000000000000",
+          "artifactId": "90ecadc6-5815-973d-4edf-e1ad3c33e586",
+          "rootFolder": "Tables"
+        }
+      }
+    },
+    "destination": {
+      "type": "DataWarehouseTable",
+      "connectionSettings": {
+        "type": "DataWarehouse",
+        "typeProperties": {
+          "workspaceId": "25687c1a-1c6a-4711-858c-bf717c84e11d",
+          "artifactId": "5d85e7ed-e5c8-491c-a24a-e794f717bd7c",
+          "endPoint": "fi374tfeg74ejensl6xtijj4mi-dj6gqjlkdqiupbmmx5yxzbhbdu.datawarehouse.fabric.microsoft.com"
+        }
+      }
+    },
+    "policy": {
+      "timeout": "0.12:00:00"
+    }
+  },
+  "activities": [
+    {
+      "id": "96a2721b-7c2c-4f06-b6f5-37824705eb5b",
+      "properties": {
+        "source": {
+          "datasetSettings": {
+            "schema": "dbo",
+            "table": "nyc_taxi_green_discounts"
+          }
+        },
+        "destination": {
+          "tableOption": "autoCreate",
+          "datasetSettings": {
+            "schema": "dbo",
+            "table": "nyc_taxi_green_discounts"
+          }
+        },
+        "enableStaging": true,
+        "translator": {
+          "type": "TabularTranslator"
+        },
+        "typeConversionSettings": {
+          "typeConversion": {
+            "allowDataTruncation": true,
+            "treatBooleanAsNumber": false
+          }
+        }
+      }
+    },
+    {
+      "id": "2dcdb4b0-38a6-47ab-9111-31737975aea2",
+      "properties": {
+        "source": {
+          "datasetSettings": {
+            "schema": "year_2017",
+            "table": "green_tripdata_2017"
+          }
+        },
+        "destination": {
+          "tableOption": "autoCreate",
+          "datasetSettings": {
+            "schema": "year_2017",
+            "table": "green_tripdata_2017"
+          }
+        },
+        "enableStaging": true,
+        "translator": {
+          "type": "TabularTranslator"
+        },
+        "typeConversionSettings": {
+          "typeConversion": {
+            "allowDataTruncation": true,
+            "treatBooleanAsNumber": false
+          }
+        }
+      }
+    },
+    {
+      "id": "7e9307a5-246e-4f6f-b2e8-5dc2f7eb212a",
+      "properties": {
+        "source": {
+          "datasetSettings": {
+            "schema": "year_2019",
+            "table": "green_tripdata_2019"
+          }
+        },
+        "destination": {
+          "tableOption": "autoCreate",
+          "datasetSettings": {
+            "schema": "year_2019",
+            "table": "green_tripdata_2019"
+          }
+        },
+        "enableStaging": true,
+        "translator": {
+          "type": "TabularTranslator"
+        },
+        "typeConversionSettings": {
+          "typeConversion": {
+            "allowDataTruncation": true,
+            "treatBooleanAsNumber": false
+          }
+        }
+      }
+    }
+  ]
+}

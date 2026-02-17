@@ -1,0 +1,40 @@
+{
+  "formatVersion": "202502",
+  "computeEngineSettings": {},
+  "name": "NYC_Taxi_Dataflow",
+  "queryGroups": [],
+  "documentLocale": "en-US",
+  "queriesMetadata": {
+    "nyc_taxi_green_discounts": {
+      "queryId": "f5d50755-7529-45f0-b7d8-83d2e13c75fe",
+      "queryName": "nyc_taxi_green_discounts"
+    },
+    "year_2022 green_tripdata_2022": {
+      "queryId": "3fe85509-8ce4-43ca-a5c8-3582d0062007",
+      "queryName": "year_2022 green_tripdata_2022"
+    },
+    "Output": {
+      "queryId": "4cfb424b-eb5a-4bc7-a5c5-b69bbccf3702",
+      "queryName": "Output",
+      "loadEnabled": false
+    },
+    "DefaultDestination": {
+      "queryId": "a058bd4b-23d0-4b57-aa69-dd81b5bed0c4",
+      "queryName": "DefaultDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    },
+    "PUlocationID": {
+      "queryId": "a8d8f2dd-50ac-4735-8112-6b449dccb750",
+      "queryName": "PUlocationID",
+      "loadEnabled": false
+    }
+  },
+  "connections": [
+    {
+      "path": "Lakehouse",
+      "kind": "Lakehouse",
+      "connectionId": "{\"ClusterId\":\"abcd11c8-e852-4708-8447-a52ced8b064f\",\"DatasourceId\":\"71bae4a3-f78c-4239-bbab-fcd45b6fccfa\"}"
+    }
+  ]
+}
